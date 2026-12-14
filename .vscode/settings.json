@@ -1,0 +1,6 @@
+{
+    // This project uses SQLite. The Microsoft SQL Server (mssql) extension
+    // checks .sql files as T-SQL and wrongly flags valid SQLite such as LIMIT.
+    // Turn off its error checking for this folder only.
+    "mssql.intelliSense.enableErrorChecking": false
+}

@@ -1,0 +1,9 @@
+# Built by build_database.py; rebuild instead of committing
+Data/hrrp.db
+
+# Personal working notes
+notes.md
+
+# Python / Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
